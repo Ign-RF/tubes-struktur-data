@@ -24,6 +24,10 @@ Implementasi **Multi-Linked List (MLL) Tipe A (M:N)** dalam bahasa C++ untuk stu
 ## Kompilasi & Jalankan
 
 ```bash
+g++ -static main.cpp parent.cpp child.cpp relasi.cpp -o progress3.exe
+```
+
+```bash
 g++ main.cpp parent.cpp child.cpp relasi.cpp -o tubes_mll
 ./tubes_mll
 ```
