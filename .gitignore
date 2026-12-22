@@ -1,0 +1,22 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+*.app
+
+# Non-C++ / local files
+web/
+*.pdf
+*.docx
+*.drawio
+.env*
+.vercel/
+.antislop-pixel/
+.figma/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
