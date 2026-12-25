@@ -219,6 +219,18 @@ tubes-struktur-data/
 
 ---
 
+## Unduh Executable (Windows)
+
+Jika ingin langsung menjalankan program di Windows tanpa compile ulang, unduh binary static build MinGW pada halaman GitHub Releases:
+
+- **Direct download:** [progress3.exe (v1.0.0)](https://github.com/Ign-RF/tubes-struktur-data/releases/download/v1.0.0/progress3.exe)
+- **Halaman rilis:** [Release v1.0.0](https://github.com/Ign-RF/tubes-struktur-data/releases/tag/v1.0.0)
+- **Ukuran / SHA-256:** 2.62 MB (`397f4d38a2050cda27804b26b68df48c1eca7465525605b25a342d2a5610e80d`)
+
+> **Catatan:** Karena repositori ini bersifat private, tautan unduhan hanya dapat diakses oleh akun yang sudah memiliki akses ke repositori. Jalankan langsung lewat *double-click* atau `./progress3.exe`, lalu pilih menu `20` untuk memuat data contoh.
+
+---
+
 ## Kompilasi & Jalankan
 
 **Persyaratan:** Compiler C++ dengan dukungan minimal C++11 (`g++`).
