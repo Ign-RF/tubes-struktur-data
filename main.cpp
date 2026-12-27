@@ -63,7 +63,7 @@ void muatDataContoh(ListParent &LP, ListChild &LC) {
     insertRelasi(LP, LC, "PL03", "LG03");
     insertRelasi(LP, LC, "PL03", "LG02"); // LG02 ada di PL02 dan PL03
 
-    cout << "Data contoh berhasil dimuat (3 Playlist, 5 Lagu, 6 Relasi)." << endl;
+    cout << "Playlist tersimpan berhasil dimuat (3 Playlist, 5 Lagu, 6 Relasi)." << endl;
     cout << "Catatan: LG05 sengaja belum masuk playlist agar bisa menguji poin (r)." << endl;
 }
 
@@ -90,7 +90,7 @@ void tampilkanMenu() {
     cout << "17. [q] Hitung Jumlah Playlist dari Lagu Tertentu" << endl;
     cout << "18. [r] Hitung Lagu yang Belum Punya Playlist" << endl;
     cout << "19. [s] Edit Relasi (Ganti Lagu pada Playlist Tertentu)" << endl;
-    cout << "20.     Muat Data Contoh (Untuk Demo Cepat)" << endl;
+    cout << "20.     Muat Playlist Tersimpan" << endl;
     cout << "21.     Putar Playlist (Loop Playlist dari Awal)" << endl;
     cout << "22.     Putar Lagu (Loop Lagu Sendiri)" << endl;
     cout << "23.     Tampilkan Playlist & Lagu Mundur (DLL prev)" << endl;

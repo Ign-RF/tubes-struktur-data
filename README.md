@@ -1,6 +1,6 @@
 # Sistem Manajemen Playlist & Lagu — Multi-Linked List (C++)
 
-Implementasi **Multi-Linked List (MLL) Tipe A (relasi M:N)** berbasis C++ untuk studi kasus **Sistem Manajemen Playlist & Lagu**. Proyek ini merupakan deliverable **Progress 3 / Final** Tugas Besar Struktur Data dengan seluruh **19 spesifikasi (`a`–`s`, 100/100 poin)** plus fitur demo data contoh, simulasi pemutaran loop, dan traversal mundur Double Linked List.
+Implementasi **Multi-Linked List (MLL) Tipe A (relasi M:N)** berbasis C++ untuk studi kasus **Sistem Manajemen Playlist & Lagu**. Proyek ini merupakan deliverable **Progress 3 / Final** Tugas Besar Struktur Data dengan seluruh **19 spesifikasi (`a`–`s`, 100/100 poin)** plus fitur muat playlist tersimpan, simulasi pemutaran loop, dan traversal mundur Double Linked List.
 
 ## Anggota Kelompok
 
@@ -180,7 +180,7 @@ flowchart TD
 | 17 | `[q]` | Hitung Jumlah Playlist dari 1 Lagu | `countRelasiChild` | `relasi.cpp` | `O(P + R_total)` | Ignasius |
 | 18 | `[r]` | Hitung & Tampilkan Lagu Tanpa Playlist | `countChildTanpaRelasi` | `relasi.cpp` | `O(C * (P + R_total))` | Nicky |
 | 19 | `[s]` | Ganti Lagu pada Playlist | `editRelasi` | `relasi.cpp` | `O(P + C + R_P)` | Nicky |
-| 20 | — | Muat Data Contoh (Demo) | `muatDataContoh` | `main.cpp` | `O(P + C + R_total)` | Bersama |
+| 20 | — | Muat Playlist Tersimpan | `muatDataContoh` | `main.cpp` | `O(P + C + R_total)` | Bersama |
 | 21 | — | Simulasi Loop Playlist | `simulasiLoopPlaylist` | `relasi.cpp` | `O(P + k * R_P)` | Nicky |
 | 22 | — | Simulasi Loop Lagu (*Repeat One*) | `simulasiLoopLagu` | `child.cpp` | `O(C + k)` | Nicky |
 | 23 | — | Traversal Mundur DLL (`prev`) | `showAllParentBackward`, `showAllChildBackward` | `parent.cpp`, `child.cpp` | `O(P + C)` | Bersama |
@@ -190,9 +190,9 @@ flowchart TD
 
 ---
 
-## Data Contoh (Menu 20)
+## Playlist Tersimpan (Menu 20)
 
-Menu **20** memuat data awal yang aman dipanggil ulang (idempoten) untuk menguji seluruh kasus M:N:
+Menu **20** memuat 3 playlist tersimpan (preset dalam memori) yang aman dipanggil ulang (idempoten) untuk menguji seluruh kasus M:N:
 
 | Playlist | Lagu di Dalamnya | Total Durasi |
 | --- | --- | :---: |
@@ -213,7 +213,7 @@ tubes-struktur-data/
 ├── parent.cpp   # Implementasi CRUD & traversal maju/mundur ListParent (Playlist - DLL)
 ├── child.cpp    # Implementasi CRUD, traversal maju/mundur & loop lagu ListChild (Lagu - DLL)
 ├── relasi.cpp   # Implementasi operasi relasi, traversal M:N, loop playlist, & utilitas memori
-├── main.cpp     # Entry point, menu CLI (0-23), validasi input, dan data contoh
+├── main.cpp     # Entry point, menu CLI (0-23), validasi input, dan playlist tersimpan
 └── README.md    # Dokumentasi arsitektur, ERD, alur kerja, dan panduan kompilasi
 ```
 
@@ -223,11 +223,11 @@ tubes-struktur-data/
 
 Jika ingin langsung menjalankan program di Windows tanpa compile ulang, unduh binary static build MinGW pada halaman GitHub Releases:
 
-- **Direct download:** [progress3.exe (v1.0.0)](https://github.com/Ign-RF/tubes-struktur-data/releases/download/v1.0.0/progress3.exe)
-- **Halaman rilis:** [Release v1.0.0](https://github.com/Ign-RF/tubes-struktur-data/releases/tag/v1.0.0)
-- **Ukuran / SHA-256:** 2.62 MB (`397f4d38a2050cda27804b26b68df48c1eca7465525605b25a342d2a5610e80d`)
+- **Direct download:** [progress3.exe (v1.0.1)](https://github.com/Ign-RF/tubes-struktur-data/releases/download/v1.0.1/progress3.exe)
+- **Halaman rilis:** [Release v1.0.1](https://github.com/Ign-RF/tubes-struktur-data/releases/tag/v1.0.1)
+- **Ukuran / SHA-256:** 2.62 MB (`de3d130134ab23f64e20e6bba57a6efd4483cf4d67bddddc2c38721d49db849b`)
 
-> **Catatan:** Karena repositori ini bersifat private, tautan unduhan hanya dapat diakses oleh akun yang sudah memiliki akses ke repositori. Jalankan langsung lewat *double-click* atau `./progress3.exe`, lalu pilih menu `20` untuk memuat data contoh.
+> **Catatan:** Karena repositori ini bersifat private, tautan unduhan hanya dapat diakses oleh akun yang sudah memiliki akses ke repositori. Jalankan langsung lewat *double-click* atau `./progress3.exe`, lalu pilih menu `20` untuk memuat playlist tersimpan.
 
 ---
 
